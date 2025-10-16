@@ -36,5 +36,5 @@ All materials have been **recreated and anonymized** to demonstrate documentatio
 
 ## Contact  
 
-- 🌐 [LinkedIn](www.linkedin.com/in/vanessa-guerrero-hernández-6875671b5)  
+- 🌐 <a href="https://www.linkedin.com/in/vanessa-guerrero-hernández-6875671b5" target="_blank">LinkedIn</a>
 - ✉️ vanghdez@gmail.com
