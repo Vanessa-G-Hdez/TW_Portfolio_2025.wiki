@@ -1,5 +1,3 @@
-# Guide: One-Step Card Payments with OTP Authentication
-
 ## Overview
 
 **OTP (One-Time Password)** authentication adds an extra layer of security for online payments. It requires the user to enter a single-use password to confirm the ownership of a card before the transaction is completed.
