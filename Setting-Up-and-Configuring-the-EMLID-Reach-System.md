@@ -1,5 +1,4 @@
-# Setting Up and Configuring the EMLID Reach System
-
+## Overview
 This guide walks you through the setup and configuration of the **EMLID Reach RS2+** and **RS3** devices for field data collection.  
 It is designed for technicians and researchers working in environmental or geospatial monitoring projects.
 
