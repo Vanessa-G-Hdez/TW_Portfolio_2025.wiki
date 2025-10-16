@@ -42,8 +42,12 @@ Before setting up the equipment:
 ### A. When revisiting a known site:
 1. Open the **EMLID Reach app** and refresh the device list.  
 2. Go to **Base Settings → Coordinate Input Method → Manual**.  
-3. Enter the measured **antenna height** (e.g., `1.548` m).  
+3. Enter the measured **antenna height** (e.g., `1.68s` m).  
 4. Input the previously saved **latitude, longitude, and altitude** coordinates.  
+
+![emlid_poner_coordenadas](https://github.com/user-attachments/assets/41e8ad96-ae44-4e28-865e-6d0a0cbe7e86)
+
+
 5. Save the configuration.
 
 ### B. When setting up a new site:
@@ -51,7 +55,14 @@ Before setting up the equipment:
 2. Choose **Averaging Method: Single (SINGLE)**.  
 3. Enter the antenna height.  
 4. Set the **Averaging Time** to 45 seconds or 1 minute.  
+
+![emlid_tiempo](https://github.com/user-attachments/assets/c22e8a3c-1be3-40e6-b708-fb51e4b0def4)
+
+
 5. Once coordinates appear, **take a screenshot** or **note them down** for future reference.
+
+![emlid_mediasingle](https://github.com/user-attachments/assets/48cbb4fe-aebd-4b99-a7b5-ee096a54de8b)
+
 
 > **Note:** The PDOP value should remain below 2. High values indicate signal interference (trees, clouds, rain, or nearby structures).
 
@@ -76,8 +87,17 @@ Before setting up the equipment:
 1. In the app, go to **Survey → Projects**.  
 2. To create a new project:
    - Tap **“+”**, name the project, and enter the author name.  
+
+![emlid_proyecto](https://github.com/user-attachments/assets/f99ac294-4d11-4932-bb0e-e34e60b9ced6)
+
    - Select the coordinate system (e.g., `ITRF2008 / UTM Zone 14N`).  
+
+![emlid_itrf](https://github.com/user-attachments/assets/85c3faec-8a7d-47ff-a26e-607efadccb5c)
+
    - Choose the vertical datum (e.g., `Mexico GGM10 height`).  
+
+![emlid_altura](https://github.com/user-attachments/assets/bdb4ec0a-a8ee-4b54-936e-711e5640cfa3)
+
    - Save.  
 3. To reuse an existing project, select it from the list.
 
