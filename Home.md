@@ -19,7 +19,7 @@ All materials have been **recreated and anonymized** to demonstrate documentatio
 
 - [[User Guide: One-Step Card Payments with OTP Authentication]]
 - [[Setting Up and Configuring the EMLID Reach System]]  
-- [[ODK Collect User Guide]]  
+- [[Technical Guide for the Plant Delivery Form in ODK Collect]]  
 - [[Environmental Report Style Guide]]  
 
 ---
